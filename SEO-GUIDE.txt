@@ -1,0 +1,48 @@
+SEO GUIDE: Omidiora Oluwakemi website
+=====================================
+
+UPLOAD (GitHub, then Vercel). Put these at the TOP LEVEL of the repo:
+  index.html   robots.txt   sitemap.xml   llms.txt   images/ (og-image.jpg, kemi.jpg)
+
+STEP 1: SET THE REAL DOMAIN (important)
+Every address in index.html, robots.txt, sitemap.xml and llms.txt currently says
+https://www.example.com . Google ignores the site until this is your real domain.
+Send the domain to Claude and it will be replaced everywhere, or do a find and
+replace of  https://www.example.com  with  https://yourdomain.com  in all four files.
+
+STEP 2: CONNECT A DOMAIN
+In Vercel: Project > Settings > Domains > add your domain. A your-name.vercel.app
+address works too, but a custom domain (for example theglobaloluwakemi.com) is better for ranking.
+
+STEP 3: TELL GOOGLE AND BING
+- Google Search Console (search.google.com/search-console): add the site, verify it,
+  submit  /sitemap.xml , then use "URL inspection" > "Request indexing" for the homepage.
+  Paste the verification tag into the comment line near the top of index.html's <head>.
+- Bing Webmaster Tools (bing.com/webmasters): add the site (you can import it from
+  Search Console) and submit the sitemap. ChatGPT search and Copilot rely on Bing, so this matters for AI answers.
+
+STEP 4: BUILD TRUST SIGNALS (this is what actually moves rankings)
+- Use the same name everywhere: "Omidiora Oluwakemi" / "Theglobaloluwakemi", and the same
+  one-line description: "Personal brand and social media strategist and creator educator".
+- Put the website link in your Instagram, LinkedIn and Facebook bios and LinkedIn "Featured".
+- Ask the four reviewers to also post their words on LinkedIn, and add new reviews to the site.
+- Get mentions from other sites: guest posts, podcasts, creator communities, event pages. Each
+  link to your site from a real page helps both Google and AI assistants.
+- Post helpful content on LinkedIn and Instagram that uses the phrases people search:
+  "how to build a personal brand", "social media content plan", "personal brand statement".
+
+WHAT IS ALREADY DONE IN index.html
+- Keyword title and description, canonical link, Open Graph and Twitter cards with a share image.
+- Structured data (schema.org): Person, ProfessionalService, WebSite, WebPage and FAQPage
+  (11 questions). This is the format Google and AI assistants read most easily.
+- One H1, clear H2 headings that contain the search phrases, image alt text on every picture.
+- 11 plain-language FAQ answers written the way people ask AI assistants and Google.
+- robots.txt that allows Google, Bing, ChatGPT, Claude, Perplexity and other AI crawlers.
+- llms.txt: a short, factual summary for AI assistants.
+- Faster page: repeated images are no longer stored several times (4.5 MB down to 1.7 MB).
+
+HONEST LIMITS
+Nobody can guarantee a ranking or that ChatGPT or any other AI will recommend a site.
+New sites usually take a few weeks to appear, and ranking depends on links, reviews and
+consistent content over time. This setup removes the technical barriers and gives search
+engines and AI assistants clear, accurate facts to use.
